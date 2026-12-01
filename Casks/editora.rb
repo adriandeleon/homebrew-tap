@@ -1,11 +1,11 @@
-# Generated with JReleaser 1.26.0 at 2026-11-25T19:04:39.419057046-06:00
+# Generated with JReleaser 1.26.0 at 2026-12-01T19:00:45.661095559Z
 cask "editora" do
   desc "A keyboard-driven, cross-platform programmer's text editor."
-  homepage "https://github.com/adriandeleon/Editora"
-  url "https://github.com/adriandeleon/Editora/releases/download/v0.29.0/Editora-0.29.0-macos-arm64.dmg",
+  homepage "https://editora-project.dev"
+  url "https://github.com/adriandeleon/Editora/releases/download/v0.30.1/Editora-0.30.1-macos-arm64.dmg",
       verified: "github.com"
-  version "0.29.0"
-  sha256 "37f77d72978d24919b8cfdf86d840ffc711a9e9b68efe34e828f75525a3e8ed8"
+  version "0.30.1"
+  sha256 "d4411ac3b92a221f27527e108fe122806084431e4f3a38b21bba5d3c18568912"
   name "Editora"
 
   depends_on arch: :arm64

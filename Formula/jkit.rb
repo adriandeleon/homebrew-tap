@@ -3,7 +3,7 @@ class Jkit < Formula
   desc "Installs and switches JDKs, Maven, Gradle and sbt"
   homepage "https://jkit-project.dev"
   # stated, not scanned from the URL: "jkit-0.3.0-linux-aarch64" holds other numbers too
-  version "0.6.0"
+  version "0.7.0"
   # jkit's own code is MIT; the binary also carries the libraries and Java runtime parts listed
   # in THIRD-PARTY-NOTICES (the main licenses; the notices file has every one)
   license all_of: [
@@ -25,23 +25,23 @@ class Jkit < Formula
     depends_on macos: :sonoma
 
     on_arm do
-      url "https://github.com/adriandeleon/jkit/releases/download/v0.6.0/jkit-0.6.0-macos-aarch64.tar.gz"
-      sha256 "a5d87d504f12bfc118e74fb1ebf0414949709c7576f620cabbc8420635213b05"
+      url "https://github.com/adriandeleon/jkit/releases/download/v0.7.0/jkit-0.7.0-macos-aarch64.tar.gz"
+      sha256 "a6cd9810c373f8ad58df1bd8c1db3efd66d28783d97a1c8d0928a015ed0d3ffe"
     end
     on_intel do
-      url "https://github.com/adriandeleon/jkit/releases/download/v0.6.0/jkit-0.6.0-macos-x64.tar.gz"
-      sha256 "f9895f6f06584140b15c65e8281f8961ee3bbe3f4eb8c4737803fddb05f12b43"
+      url "https://github.com/adriandeleon/jkit/releases/download/v0.7.0/jkit-0.7.0-macos-x64.tar.gz"
+      sha256 "fc585dec0c7acc0d20fb1284e96d5553a1ff9c563541929dc0a5558e4eeaefe0"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/adriandeleon/jkit/releases/download/v0.6.0/jkit-0.6.0-linux-aarch64.tar.gz"
-      sha256 "42a0b1c673a5e4094f1e03efe2e13787b73fcb478926da3fba59d5489cf79b75"
+      url "https://github.com/adriandeleon/jkit/releases/download/v0.7.0/jkit-0.7.0-linux-aarch64.tar.gz"
+      sha256 "882f4f68db5ff374f646bc16fbb3f37ccf4e1891415b6a761bee8941c238bfc2"
     end
     on_intel do
-      url "https://github.com/adriandeleon/jkit/releases/download/v0.6.0/jkit-0.6.0-linux-x64.tar.gz"
-      sha256 "b6877213a7afa5269c7bd7bf98d5f17dac7f5691581c8366c73eb698a19bfa00"
+      url "https://github.com/adriandeleon/jkit/releases/download/v0.7.0/jkit-0.7.0-linux-x64.tar.gz"
+      sha256 "ddb4cbb18257e88cc84b0c8a4fd2533d6591b56319cd23224a3789835299900a"
     end
   end
 
